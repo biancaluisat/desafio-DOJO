@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5; 
+}
+
+.login-container {
+    width: 380px; 
+    background-color: #ffffff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 30px;
+    box-shadow: 0 4px 12px grey;
+}
+
+.bemvindo {
+    font-size: 1.8em;
+    margin: 0;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.subtitle {
+    font-size: 1em;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.login-form-content {
+    width: 100%;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.textos {
+    display: block;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.form {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form:focus {
+    border-color: #4A90E2;
+}
+
+.esqueceu {
+    display: block; 
+    font-size: 0.85em;
+    color: #4A90E2;
+    text-decoration: none;
+    text-align: right;
+    margin-bottom: 25px;
+    transition: color 0.3s;
+}
+
+.esqueceu:hover {
+    text-decoration: underline;
+}
+
+.botao {
+    background-color: #6d5add;
+    color: white;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-bottom: 15px;
+}
+
+.botao:hover {
+    background-color: rgb(97, 34, 148);
+}
